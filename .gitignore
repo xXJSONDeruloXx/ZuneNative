@@ -1,0 +1,5 @@
+out/
+*.text
+*.cab
+*.bin
+__pycache__/
